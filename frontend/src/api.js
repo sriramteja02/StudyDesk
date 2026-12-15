@@ -1,7 +1,10 @@
 import axios from 'axios';
 import Cookies from 'js-cookie';
 
-export const BASE_URL = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000').replace(/\/+$/, '');
+export const BASE_URL = (
+  import.meta.env.VITE_API_BASE_URL ||
+  'https://studydesk-api-l165-py4b.onrender.com'
+).replace(/\/+$/, '');
 export const apiFetch = axios.create({
   baseURL: BASE_URL,
   headers: { 'Content-Type': 'application/json' },
