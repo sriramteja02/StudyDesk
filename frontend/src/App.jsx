@@ -2212,7 +2212,7 @@ function Librarian() {
             {[0, 1, 2, 3].map(x => <option key={x} value={x}>{x}</option>)}
           </select>
         </label>
-        <div className="legend">🟢 Occupied　 🟠 Awaiting check-in　 🟡 Pending approval　 ⚪ Free　 ▧ Out of service</div>
+        <div className="legend">🟢 Avaliable　 ▧ Out of service</div>
         <div className="occupancy">
           {occ.map(s => (
             <div className={'tile ' + s.state} key={s.id}>
